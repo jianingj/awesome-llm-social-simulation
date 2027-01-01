@@ -89,6 +89,7 @@ Trust [[paper]](https://arxiv.org/abs/2507.02197)
 
 
 ## Sociology and Social Behavior
+* [2025.09] Wang et al., Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations [[paper]](https://arxiv.org/abs/2509.16457)
 * [2025.06] Guan et al., Modeling Earth-Scale Human-Like Societies with One Billion Agents [[paper]](https://arxiv.org/abs/2506.12078)
 * [2025.06] Li et al., Position: Simulating Society Requires Simulating Thought [[paper]](https://arxiv.org/abs/2506.06958)
 * [2025.05] Zhou et al., Simulating Prosocial Behavior and Social Contagion in LLM Agents under Institutional Interventions [[paper]](https://arxiv.org/abs/2505.15857)
